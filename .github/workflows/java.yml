@@ -4,6 +4,8 @@ name: Exercicio Calculadora
 # Quando a pipeline será executada
 on:
   push:
+    branches:
+      - master
 
 
 # Trabalhos que serão executados
