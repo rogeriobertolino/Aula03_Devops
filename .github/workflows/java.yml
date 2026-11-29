@@ -2,11 +2,9 @@
 name: Exercicio Calculadora
 
 # Quando a pipeline será executada
+# Executa em qualquer push, independentemente da branch
 on:
   push:
-    branches:
-      - master
-
 
 # Trabalhos que serão executados
 jobs:
@@ -31,11 +29,10 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      # Compila o programa
+      # Compila as classes Java
       - name: Compilar
         run: javac Main.java
 
       # Executa o programa
       - name: Executar
         run: java Main
-
